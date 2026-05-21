@@ -1,6 +1,6 @@
-from app.services.chunking_service import chunk_transcript
-from app.services.emotion_service import analyze_emotion
-from app.services.sentiment_service import analyze_sentiment
+from backend.app.services.chunking_service import chunk_transcript
+from backend.app.services.emotion_service import analyze_emotion
+from backend.app.services.sentiment_service import analyze_sentiment
 
 
 def analyze_meeting(transcript: str):
